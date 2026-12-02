@@ -1,8 +1,27 @@
-
+<div align="center">
 
 # Nonstationary Row Filtering for Medical Image Classification
 
-Fourier analysis of nonstationary filtering via cyclic convolution and combination matrices — Section 5 experiments
+**Fourier analysis of nonstationary filtering via cyclic convolution and combination matrices — Section 5 experiments**
+
+*P. Zizler · Z. MD K. Islam · J. Kalina*
+
+[![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](#-installation)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.1%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org)
+[![Dataset](https://img.shields.io/badge/dataset-OCTMNIST%20%28MedMNIST%20v2%2B%29-0A7BBB)](https://medmnist.com)
+[![Theory checks](https://img.shields.io/badge/theory%20checks-105%2F105%20passing-2EA44F)](#-verifying-the-theory)
+[![Runs](https://img.shields.io/badge/training%20runs-117-6F42C1)](#-results)
+
+<br>
+
+<img src="assets/fig_mask_response.png" width="95%" alt="Stationary vs nonstationary mask, convolution matrix and frequency response">
+
+<sub><b>Top:</b> a stationary Gaussian mask gives a circulant operator and a <i>diagonal</i> frequency coupling.
+<b>Bottom:</b> a spatially varying mask makes the filter width change along the row, and output frequencies start to couple to neighbouring input frequencies.</sub>
+
+</div>
+
+---
 
 ## 📌 Overview
 
